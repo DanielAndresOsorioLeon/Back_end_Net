@@ -1,0 +1,15 @@
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\bin\Debug\net9.0\Nps.Application.deps.json
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\bin\Debug\net9.0\Nps.Application.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\bin\Debug\net9.0\Nps.Application.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\bin\Debug\net9.0\Nps.Domain.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\bin\Debug\net9.0\Nps.Domain.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.csproj.AssemblyReference.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.AssemblyInfoInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.AssemblyInfo.cs
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Appl.38FCD879.Up2Date
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\refint\Nps.Application.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\Nps.Application.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Application\obj\Debug\net9.0\ref\Nps.Application.dll

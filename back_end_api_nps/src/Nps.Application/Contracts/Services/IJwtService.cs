@@ -1,0 +1,16 @@
+﻿using Nps.Domain.Entities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Nps.Application.Contracts.Services
+{
+    public interface IJwtService
+    {
+        string GenerateToken(User user);
+        string GenerateRefreshToken();
+        int GetTokenExpiryMinutes();
+    }
+}

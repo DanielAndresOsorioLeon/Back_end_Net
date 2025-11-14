@@ -1,0 +1,11 @@
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\bin\Debug\net9.0\Nps.Domain.deps.json
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\bin\Debug\net9.0\Nps.Domain.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\bin\Debug\net9.0\Nps.Domain.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.AssemblyInfoInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.AssemblyInfo.cs
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\refint\Nps.Domain.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\Nps.Domain.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Domain\obj\Debug\net9.0\ref\Nps.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Infrastructure.deps.json
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Infrastructure.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Infrastructure.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Application.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Domain.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Application.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\bin\Debug\net9.0\Nps.Domain.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.AssemblyInfo.cs
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infr.CE22CA0C.Up2Date
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\refint\Nps.Infrastructure.dll
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\Nps.Infrastructure.pdb
+C:\Users\Administrador\Desktop\Back_end_prueba\back_end_api_nps\src\Nps.Infrastructure\obj\Debug\net9.0\ref\Nps.Infrastructure.dll

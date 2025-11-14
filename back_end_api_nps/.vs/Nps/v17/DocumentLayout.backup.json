@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07DDAAD8-6D28-43A7-B2A0-47FC676A0246}|src\\Nps\\Nps.csproj|c:\\users\\administrador\\desktop\\back_end_prueba\\back_end_api_nps\\src\\nps\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07DDAAD8-6D28-43A7-B2A0-47FC676A0246}|src\\Nps\\Nps.csproj|solutionrelative:src\\nps\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07DDAAD8-6D28-43A7-B2A0-47FC676A0246}|src\\Nps\\Nps.csproj|c:\\users\\administrador\\desktop\\back_end_prueba\\back_end_api_nps\\src\\nps\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07DDAAD8-6D28-43A7-B2A0-47FC676A0246}|src\\Nps\\Nps.csproj|solutionrelative:src\\nps\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{217E076B-E317-4ED4-A5A5-C24566E757F9}|src\\Nps.Infrastructure\\Nps.Infrastructure.csproj|c:\\users\\administrador\\desktop\\back_end_prueba\\back_end_api_nps\\src\\nps.infrastructure\\persistence\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{217E076B-E317-4ED4-A5A5-C24566E757F9}|src\\Nps.Infrastructure\\Nps.Infrastructure.csproj|solutionrelative:src\\nps.infrastructure\\persistence\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{217E076B-E317-4ED4-A5A5-C24566E757F9}|src\\Nps.Infrastructure\\Nps.Infrastructure.csproj|c:\\users\\administrador\\desktop\\back_end_prueba\\back_end_api_nps\\src\\nps.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{217E076B-E317-4ED4-A5A5-C24566E757F9}|src\\Nps.Infrastructure\\Nps.Infrastructure.csproj|solutionrelative:src\\nps.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Nps\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps\\appsettings.json",
+              "RelativeToolTip": "src\\Nps\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T11:26:41.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps.Infrastructure\\Persistence\\DapperContext.cs",
+              "RelativeDocumentMoniker": "src\\Nps.Infrastructure\\Persistence\\DapperContext.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps.Infrastructure\\Persistence\\DapperContext.cs",
+              "RelativeToolTip": "src\\Nps.Infrastructure\\Persistence\\DapperContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:35:45.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\Nps.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\Nps.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:24:53.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Nps\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrador\\Desktop\\Back_end_prueba\\back_end_api_nps\\src\\Nps\\Program.cs",
+              "RelativeToolTip": "src\\Nps\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:19:58.289Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
